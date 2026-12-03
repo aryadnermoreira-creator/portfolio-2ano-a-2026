@@ -19,6 +19,10 @@
     .ferias-dica{padding:.9rem 1rem;border-left:4px solid var(--gold);background:var(--paper)}
     #menu a[href="#guia-ferias"]{background:var(--forest);color:white}
     #guia-ferias a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+    #biblioteca-digital .bib-credit{font-weight:700}
+    #biblioteca-digital .bib-source{font-size:.82rem;margin-top:.65rem}
+    #menu a[href="#biblioteca-digital"]{white-space:nowrap}
+    @media (min-width:981px){header .nav-wrap nav{flex-wrap:wrap;justify-content:flex-end}}
   </style>
 </head>
 <body>
@@ -26,7 +30,7 @@
 <header class="topbar"><div class="nav-wrap">
   <a class="brand" href="#inicio"><img src="assets/images/foto-1.jpg" width="475" height="240" alt="Fundação Lar São José" loading="eager"><span>2º Ano A <small>Portfólio pedagógico • 2026</small></span></a>
   <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menu</button>
-  <nav id="menu" aria-label="Seções da página"><a href="#trajetoria">Trajetória</a><a href="#memorias">Memórias</a><a href="#assemblagem">Assemblagem</a><a href="#rio-vermelho">Rio Vermelho</a><a href="#literatura">Literatura</a><a href="#familias">Famílias</a><a href="#guia-ferias">Guia para as férias</a></nav>
+  <nav id="menu" aria-label="Seções da página"><a href="#trajetoria">Trajetória</a><a href="#memorias">Memórias</a><a href="#assemblagem">Assemblagem</a><a href="#rio-vermelho">Rio Vermelho</a><a href="#literatura">Literatura</a><a href="#familias">Famílias</a><a href="#guia-ferias">Guia para as férias</a><a href="#biblioteca-digital">Biblioteca digital</a></nav>
 </div></header>
 <main id="conteudo">
 <section id="inicio" class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow light">Portfólio de aprendizagens • 2026</p><h1>Um ano de histórias e descobertas</h1><p class="lead">Cada palavra descoberta, cada pergunta e cada experiência compartilhada fizeram parte do caminho do 2º Ano A.</p><p>Lar São José • Cidade de Goiás • Prof.ª Aryadne</p><a class="button" href="#memorias">Percorrer nossas memórias <span aria-hidden="true">↓</span></a></div><figure class="hero-image"><img src="assets/images/memorias/cora-ilustracao-2026-v2.jpg" width="1448" height="1086" alt="Ilustração da turma em visita à Casa de Cora Coralina" loading="eager" fetchpriority="high" decoding="async"><figcaption>Pequenos leitores, grandes descobertas.</figcaption></figure></div></section>
@@ -169,10 +173,34 @@
       <h3 id="ferias-em-casa">Um encontro de leitura em casa</h3>
       <div class="family-cards ferias-cards">
         <article><h4>Um gibi, muitas vozes</h4><p>Escolham uma história do gibi e experimentem ler os diálogos com vozes diferentes. Depois, cada pessoa pode dizer de qual personagem mais gostou.</p></article>
-        <article><h4>Amoras, de Emicida</h4><p>Leiam um trecho em família e conversem: que fruta, cheiro ou sabor traz de volta uma história para vocês?</p><a href="https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788574068367.pdf">Ler o trecho da editora (PDF)</a></article>
+        <article><h4>Biblioteca digital</h4><p>Histórias para ler, ouvir ou cantar em família, incluindo o trecho de <em>Amoras</em> que a editora disponibilizou.</p><a href="#biblioteca-digital">Escolher uma leitura</a></article>
       </div>
     </section>
   </div>
+</section>
+<section id="biblioteca-digital" class="section wrap" aria-labelledby="biblioteca-digital-titulo">
+  <div class="section-heading">
+    <p class="eyebrow">2º Ano A • Leitura em família</p>
+    <h2 id="biblioteca-digital-titulo">Biblioteca digital</h2>
+    <p class="intro">Escolham um livro para ler juntos, ouvir ou cantar. Esta estante reúne histórias em português, com acesso gratuito nas páginas de quem publicou as obras. Os arquivos abrem na fonte original.</p>
+  </div>
+  <section class="ferias-grupo" aria-labelledby="bib-integrais">
+    <h3 id="bib-integrais">Livros completos</h3>
+    <div class="family-cards ferias-cards">
+        <article><h4>E o medo, que medo tem?</h4><p class="bib-credit">Ana Paula Marques · ilustrações de Cris Soares</p><p>Versos sobre os medos que crianças e adultos sentem. Depois de ler, vocês podem inventar juntos mais um verso.</p><a href="https://apistorage.seduc.ce.gov.br/paicidadecerta/wp-content/uploads/2025/05/13142500/01-E-O-MEDO-QUE-MEDO-TEM.pdf">Ler o livro completo (PDF)</a><p class="bib-source">Seduc Ceará · PAIC, Prosa e Poesia</p></article>
+        <article><h4>O Jabuti não tá nem aí</h4><p class="bib-credit">Itamar Assumpção · ilustrações de Dalton Paula</p><p>Um jabuti passeia por rimas bem-humoradas. A edição interativa oferece narração, Libras e audiodescrição.</p><a href="https://fundacaoitau.org.br/o-jabuti-nao-esta-nem-ai/">Abrir a edição interativa</a><p class="bib-source">Editora Caixote e Fundação Itaú</p></article>
+        <article><h4>Cantigas</h4><p class="bib-credit">Ilustrações de Vanessa Alexandre · cifras de Samanta Sobral</p><p>Cantigas conhecidas para ler e cantar em família. Qual delas alguém da casa já cantava quando era criança?</p><a href="https://alfabetizacao.mec.gov.br/images/conta-pra-mim/livros/versao_digital/cantigas_versao_digital.pdf#page=1">Ler o livro completo (PDF)</a><p class="bib-source">MEC e Editora Cora · Conta pra Mim</p></article>
+        <article><h4>Os Três Porquinhos</h4><p class="bib-credit">Versão de Marismar Borém · ilustrações de Vanessa Alexandre</p><p>Uma história para fazer vozes diferentes e imaginar de que material seria a sua casa.</p><a href="https://alfabetizacao.mec.gov.br/images/conta-pra-mim/livros/versao_digital/os_3_porquinhos_versao_digital.pdf#page=1">Ler o livro completo (PDF)</a><p class="bib-source">MEC e Editora Cora · Conta pra Mim</p></article>
+        <article><h4>Cinderela</h4><p class="bib-credit">Coleção Conta pra Mim</p><p>Um conto conhecido para ler a dois e imaginar o que poderia acontecer se ninguém encontrasse o sapatinho.</p><a href="https://alfabetizacao.mec.gov.br/images/conta-pra-mim/livros/versao_digital/cinderela_versao_digital.pdf#page=1">Ler o livro completo (PDF)</a><p class="bib-source">MEC e Editora Cora · Conta pra Mim</p></article>
+    </div>
+  </section>
+  <section class="ferias-grupo" aria-labelledby="bib-trechos">
+    <h3 id="bib-trechos">Um gostinho da leitura</h3>
+    <p>Aqui fica o trecho que a editora liberou para conhecer o livro.</p>
+    <div class="family-cards ferias-cards">
+        <article><h4>Amoras</h4><p class="bib-credit">Emicida · ilustrações de Aldo Fabrini</p><p>Um pai e uma filha conversam perto de uma amoreira. A história convida a falar de identidade, afeto e orgulho de quem somos.</p><a href="https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788574068367.pdf">Ler o trecho gratuito (PDF)</a><p class="bib-source">Companhia das Letrinhas · trecho, não a íntegra</p></article>
+    </div>
+  </section>
 </section>
 <section class="closing"><div class="wrap"><p>“Aprender a ler é ganhar novas maneiras de conhecer e compreender o mundo.”</p><small>Com carinho, professora Aryadne • 2º Ano A • 2026</small></div></section>
 </main>
