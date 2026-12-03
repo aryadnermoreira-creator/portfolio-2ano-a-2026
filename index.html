@@ -8,13 +8,25 @@
   <title>Memórias de 2026 | 2º Ano A — Lar São José</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <style>
+    .ferias-atalhos{display:flex;flex-wrap:wrap;gap:.65rem;margin:1.15rem 0 2rem}
+    .ferias-atalhos a{display:inline-block;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--green);font-weight:800;text-underline-offset:.15em}
+    .ferias-grupo{margin-block:2.4rem}
+    .ferias-grupo h3{margin-bottom:.65rem;font-size:clamp(1.45rem,2.8vw,2rem)}
+    .ferias-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));margin-block:1rem}
+    .ferias-cards h4{margin:0 0 .55rem;color:var(--forest);font-size:1.1rem}
+    .ferias-cards p+p{margin-top:.55rem}
+    .ferias-dica{padding:.9rem 1rem;border-left:4px solid var(--gold);background:var(--paper)}
+    #menu a[href="#guia-ferias"]{background:var(--forest);color:white}
+    #guia-ferias a:focus-visible{outline:2px solid var(--forest);outline-offset:3px}
+  </style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="topbar"><div class="nav-wrap">
   <a class="brand" href="#inicio"><img src="assets/images/foto-1.jpg" width="475" height="240" alt="Fundação Lar São José" loading="eager"><span>2º Ano A <small>Portfólio pedagógico • 2026</small></span></a>
   <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" hidden>Menu</button>
-  <nav id="menu" aria-label="Seções da página"><a href="#trajetoria">Trajetória</a><a href="#memorias">Memórias</a><a href="#assemblagem">Assemblagem</a><a href="#rio-vermelho">Rio Vermelho</a><a href="#literatura">Literatura</a><a href="#familias">Famílias</a></nav>
+  <nav id="menu" aria-label="Seções da página"><a href="#trajetoria">Trajetória</a><a href="#memorias">Memórias</a><a href="#assemblagem">Assemblagem</a><a href="#rio-vermelho">Rio Vermelho</a><a href="#literatura">Literatura</a><a href="#familias">Famílias</a><a href="#guia-ferias">Guia para as férias</a></nav>
 </div></header>
 <main id="conteudo">
 <section id="inicio" class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow light">Portfólio de aprendizagens • 2026</p><h1>Um ano de histórias e descobertas</h1><p class="lead">Cada palavra descoberta, cada pergunta e cada experiência compartilhada fizeram parte do caminho do 2º Ano A.</p><p>Lar São José • Cidade de Goiás • Prof.ª Aryadne</p><a class="button" href="#memorias">Percorrer nossas memórias <span aria-hidden="true">↓</span></a></div><figure class="hero-image"><img src="assets/images/memorias/cora-ilustracao-2026-v2.jpg" width="1448" height="1086" alt="Ilustração da turma em visita à Casa de Cora Coralina" loading="eager" fetchpriority="high" decoding="async"><figcaption>Pequenos leitores, grandes descobertas.</figcaption></figure></div></section>
@@ -100,7 +112,67 @@
   </div>
 </div></section>
 
-<section id="familias" class="section wrap families"><div><p class="eyebrow">Leitura para além da escola</p><h2>Nas férias, a leitura continua</h2><p>Sem transformar as férias em obrigação escolar, as famílias podem ler juntas, contar histórias, conversar sobre personagens e visitar espaços que aproximam as crianças dos livros.</p></div><div class="family-cards"><article><h3>Biblioteca Multicultural Obá Biyi</h3><p>Um espaço de leitura no Espaço Cultural Vila Esperança, na Cidade de Goiás. Confirme os horários antes da visita.</p><a href="https://vilaesperanca.com/biblioteca-oba-biyi/" target="_blank" rel="noopener noreferrer">Conhecer a biblioteca ↗</a></article><article><h3>Leitura compartilhada</h3><p>Escolher um livro, ouvir a criança e conversar sobre as imagens já transforma a leitura em um encontro afetivo.</p></article><article><h3>Histórias da família</h3><p>Memórias, causos, receitas e brincadeiras também são textos culturais que passam de uma geração a outra.</p></article></div></section>
+<section id="familias" class="section wrap families"><div><p class="eyebrow">Leitura para além da escola</p><h2>Nas férias, a leitura continua</h2><p>Sem transformar as férias em obrigação escolar, as famílias podem ler juntas, contar histórias, conversar sobre personagens e visitar espaços que aproximam as crianças dos livros.</p><p><a class="source-link" href="#guia-ferias">Abrir o Guia para as férias ↗</a></p></div><div class="family-cards"><article><h3>Biblioteca Multicultural Obá Biyi</h3><p>Um espaço de leitura no Espaço Cultural Vila Esperança, na Cidade de Goiás. Confirme os horários antes da visita.</p><a href="https://vilaesperanca.com/biblioteca-oba-biyi/" target="_blank" rel="noopener noreferrer">Conhecer a biblioteca ↗</a></article><article><h3>Leitura compartilhada</h3><p>Escolher um livro, ouvir a criança e conversar sobre as imagens já transforma a leitura em um encontro afetivo.</p></article><article><h3>Histórias da família</h3><p>Memórias, causos, receitas e brincadeiras também são textos culturais que passam de uma geração a outra.</p></article></div></section>
+<section id="guia-ferias" class="section band" aria-labelledby="guia-ferias-titulo">
+  <div class="wrap">
+    <div class="section-heading">
+      <p class="eyebrow">2º Ano A • Guia para famílias</p>
+      <h2 id="guia-ferias-titulo">Guia para as férias</h2>
+      <p class="intro"><strong>Leia a Cidade de Goiás.</strong> Nas férias, a leitura também mora nas praças, nos livros que a gente troca e nas histórias que os museus guardam. Escolham um passeio ou uma ideia para fazer em casa, sem pressa.</p>
+    </div>
+
+    <div class="ferias-atalhos" aria-label="Atalhos do guia">
+      <a href="#ferias-passeios">Passeios e livros</a>
+      <a href="#ferias-bibliotecas">Bibliotecas</a>
+      <a href="#ferias-museus">Museus</a>
+      <a href="#ferias-em-casa">Para fazer em casa</a>
+    </div>
+
+    <section class="ferias-grupo" aria-labelledby="ferias-passeios">
+      <h3 id="ferias-passeios">Passeios a pé e livros para trocar</h3>
+      <p class="ferias-dica">Procurem <strong>Cora Coralina</strong> na Ponte da Lapa e <strong>Leodegária de Jesus</strong> e <strong>Hugo de Carvalho Ramos</strong> na Praça do Coreto. Qual detalhe de cada escultura vocês levariam para uma história?</p>
+      <div class="family-cards ferias-cards">
+        <article><h4>Dispositivo Livro Livre</h4><p>Praça Araguari, Praça do Coreto e Beco da Vila Rica. Acesso livre: leve um livro e, se puder, deixe outro.</p></article>
+        <article><h4>Beco da Vila Rica</h4><p>Atrás da Casa de Cora Coralina. Um passeio literário a céu aberto.</p></article>
+        <article><h4>Poemas em azulejos</h4><p>Nas fachadas da Rua Dom Cândido Penso, no Centro. Percurso a pé, de acesso livre.</p></article>
+        <article><h4>Galeria das Coralinas</h4><p>Rua Benedita Lemes, Setor Rio Vermelho. Galeria a céu aberto, de acesso livre.</p></article>
+        <article><h4>Geladeiras Literárias</h4><p>Carioca, Beco da Vila Rica e João Francisco. Acesso livre: leve um livro e, se puder, deixe outro.</p></article>
+      </div>
+      <p class="ferias-dica"><strong>Na Carioca:</strong> vá com um adulto. Se chover ou se o rio estiver cheio ou com correnteza, fiquem longe da margem e não entrem na água.</p>
+    </section>
+
+    <section class="ferias-grupo" aria-labelledby="ferias-bibliotecas">
+      <h3 id="ferias-bibliotecas">Bibliotecas</h3>
+      <p>Os horários abaixo são de referência. Confiram o atendimento antes de sair, especialmente no recesso, e perguntem sobre as regras de consulta e empréstimo.</p>
+      <div class="family-cards ferias-cards">
+        <article><h4>Biblioteca da UEG</h4><p>Biblioteca Frei Simão Dorvi, Av. Dr. Deusdete Ferreira de Moura, Centro.</p><p><strong>Segunda a sexta:</strong> 7h30–12h, 13h–17h e 18h–22h30, segundo a UEG.</p><a href="https://www.ueg.br/campuscoracoralina/referencia/12715">Conferir atendimento na UEG</a></article>
+        <article><h4>Biblioteca Cajuí (UFG)</h4><p>Av. Dr. Deusdete Ferreira de Moura, Centro.</p><p><strong>Segunda a sexta:</strong> 7h–22h.</p><a href="https://bc.ufg.br/p/8311-biblioteca-seccional-campus-goias-cajui-bscgo-cajui">Conferir atendimento na UFG</a></article>
+        <article><h4>Biblioteca do IFG</h4><p>Rua Dois, Residencial Bauman.</p><p><strong>Segunda a sexta:</strong> 9h–21h, para consulta no local.</p><a href="https://www.ifg.edu.br/goias/biblioteca">Conhecer a biblioteca do IFG</a></article>
+        <article><h4>Biblioteca Multicultural Obá Biyi</h4><p>Espaço Cultural Vila Esperança, Rua Padre Felipe Leddet, Setor Rio Vermelho.</p><p><strong>Acolhimento indicado no guia:</strong> terça e quinta, 14h–17h. Confiram antes de ir.</p><a href="https://vilaesperanca.com/biblioteca-oba-biyi/">Conhecer a Biblioteca Obá Biyi</a></article>
+      </div>
+    </section>
+
+    <section class="ferias-grupo" aria-labelledby="ferias-museus">
+      <h3 id="ferias-museus">Museus e espaços de memória</h3>
+      <p>Confiram horários, ingressos e necessidade de agendamento antes da visita.</p>
+      <div class="family-cards ferias-cards">
+        <article><h4>Museu das Bandeiras</h4><p>Praça do Chafariz.</p><p><strong>Horário indicado no guia:</strong> terça a sábado, 9h–12h e 13h–18h; domingos e feriados, 9h–13h.</p><a href="https://camaragoias.go.gov.br/sing_turismo/museu-das-bandeiras/">Conhecer o Museu das Bandeiras</a></article>
+        <article><h4>Museu do Judiciário</h4><p>Largo do Rosário.</p><p><strong>Visitas mediadas:</strong> quarta a sexta, 9h–12h e 13h–17h; sábado, 9h–13h.</p><a href="https://atom.tjgo.jus.br/c5zm-5kt7-tz65">Conferir a visitação no TJGO</a></article>
+        <article><h4>Museu de Arte Sacra da Boa Morte</h4><p>Junto à Praça do Coreto. Consultem a visitação antes de ir.</p><a href="https://goias.gov.br/inovacao/museus-do-estado-de-goias/">Consultar a lista oficial de museus</a></article>
+        <article><h4>Palácio Conde dos Arcos</h4><p>Praça do Coreto.</p><p><strong>Terça a sábado:</strong> 8h–17h. <strong>Domingos e feriados:</strong> 8h–13h. Para grupos, agendem a visita.</p><a href="https://goias.gov.br/cultura/palacio-conde-dos-arcos/">Conferir a visita ao Palácio</a></article>
+        <article><h4>Casa de Cora Coralina</h4><p>Rua Dom Cândido, Centro.</p><p><strong>Terça a sábado:</strong> 9h–16h40. <strong>Domingos e feriados:</strong> 9h–12h40. Confiram o horário de venda de ingressos.</p><a href="https://museucoracoralina.com.br/o-museu/">Conferir a visita à Casa de Cora</a></article>
+      </div>
+    </section>
+
+    <section class="ferias-grupo" aria-labelledby="ferias-em-casa">
+      <h3 id="ferias-em-casa">Um encontro de leitura em casa</h3>
+      <div class="family-cards ferias-cards">
+        <article><h4>Um gibi, muitas vozes</h4><p>Escolham uma história do gibi e experimentem ler os diálogos com vozes diferentes. Depois, cada pessoa pode dizer de qual personagem mais gostou.</p></article>
+        <article><h4>Amoras, de Emicida</h4><p>Leiam um trecho em família e conversem: que fruta, cheiro ou sabor traz de volta uma história para vocês?</p><a href="https://cdl-static.s3-sa-east-1.amazonaws.com/trechos/9788574068367.pdf">Ler o trecho da editora (PDF)</a></article>
+      </div>
+    </section>
+  </div>
+</section>
 <section class="closing"><div class="wrap"><p>“Aprender a ler é ganhar novas maneiras de conhecer e compreender o mundo.”</p><small>Com carinho, professora Aryadne • 2º Ano A • 2026</small></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><b>Lar São José • 2º Ano A • 2026</b><p>Portfólio pedagógico elaborado para compartilhar memórias coletivas de um ano de aprendizagem.</p></div><p class="privacy">Por cuidado com as crianças, o site não publica contatos, avaliações individuais ou nomes completos.</p></div></footer>
